@@ -8,6 +8,9 @@ public class Partida {
     private Resultado resultado;
     private Integer ronda;
 
+    public Partida() {
+    }
+
     public Partida(Long id, Long jugadorBlancas, Long jugadorNegras, Resultado resultado, Integer ronda) {
         this.id = id;
         this.jugadorBlancas = jugadorBlancas;

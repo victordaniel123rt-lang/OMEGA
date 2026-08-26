@@ -20,6 +20,7 @@ public class Main {
             System.out.println("2. Mostrar jugadores");
             System.out.println("3. Mostrar historial de un jugador");
             System.out.println("4. Crear Ronda");
+            System.out.println("5. Registrar resultado de partida");
             System.out.println("0. salir");
             opcion = sc.nextInt();
             switch (opcion){
@@ -33,6 +34,10 @@ public class Main {
                 case 4:
                     List<Jugador> jugadores = serviceJugador.obtenerJugadores();
                     torneoService.CrearRonda(jugadores); break;
+                case 5:
+                    System.out.println("Introduce el id de la partida");
+                    Long i = sc.nextLong();
+                    torneoService.registrarResultados(i); break;
             }
         }while (opcion!=0);
     }
